@@ -76,59 +76,28 @@ export const Navbar = () => {
         </a>
 
         {/* Live Search Bar */}
-        <div style={{ flex: 1, maxWidth: '480px', position: 'relative' }}>
+        <div className="search-bar">
           <Search 
             size={18} 
-            style={{ 
-              position: 'absolute', 
-              left: '14px', 
-              top: '50%', 
-              transform: 'translateY(-50%)', 
-              color: 'var(--sn-outline)' 
-            }} 
+            className="search-icon"
           />
           <input
             ref={searchInputRef}
             type="text"
-            className="input-field"
-            placeholder="Search headphones, smartwatches, keyboards... (Press '/' to focus)"
+            className="input-field search-input"
+            placeholder="Search kitchen, bedroom, audio & more..."
             value={searchQuery}
             onChange={(e) => setSearchQuery(e.target.value)}
-            style={{ paddingLeft: '42px', paddingRight: searchQuery ? '40px' : '60px', height: '44px' }}
           />
           {searchQuery ? (
             <button
+              className="search-clear"
               onClick={() => setSearchQuery('')}
-              style={{
-                position: 'absolute',
-                right: '12px',
-                top: '50%',
-                transform: 'translateY(-50%)',
-                background: 'none',
-                border: 'none',
-                color: 'var(--sn-outline)',
-                cursor: 'pointer',
-                display: 'flex'
-              }}
             >
               <X size={16} />
             </button>
           ) : (
-            <kbd style={{
-              position: 'absolute',
-              right: '12px',
-              top: '50%',
-              transform: 'translateY(-50%)',
-              background: 'var(--sn-surface-container)',
-              border: '1px solid var(--sn-outline-variant)',
-              borderRadius: 'var(--radius-sm)',
-              padding: '2px 6px',
-              fontSize: '11px',
-              fontWeight: 600,
-              color: 'var(--sn-on-surface-variant)'
-            }}>
-              /
-            </kbd>
+            <kbd className="search-hotkey">/</kbd>
           )}
         </div>
 

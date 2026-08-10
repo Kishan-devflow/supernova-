@@ -208,5 +208,6 @@ export const CATEGORIES = ['All', 'Audio', 'Tech', 'Wearables', 'Accessories', '
 export const CURRENCIES = {
   USD: { symbol: '$', rate: 1.0 },
   EUR: { symbol: '€', rate: 0.92 },
-  GBP: { symbol: '£', rate: 0.79 }
+  GBP: { symbol: '£', rate: 0.79 },
+  INR: { symbol: '₹', rate: 83.0 }
 };

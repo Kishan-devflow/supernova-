@@ -1,0 +1,88 @@
+:root {
+  /* Surface & Backgrounds */
+  --sn-surface: #f8f9ff;
+  --sn-surface-dim: #cbdbf5;
+  --sn-surface-bright: #f8f9ff;
+  --sn-surface-container-lowest: #ffffff;
+  --sn-surface-container-low: #eff4ff;
+  --sn-surface-container: #e5eeff;
+  --sn-surface-container-high: #dce9ff;
+  --sn-surface-container-highest: #d3e4fe;
+  --sn-surface-variant: #d3e4fe;
+  --sn-background: #f8f9ff;
+
+  /* Text & Content Colors */
+  --sn-on-surface: #0b1c30;
+  --sn-on-surface-variant: #464555;
+  --sn-on-background: #0b1c30;
+  --sn-inverse-surface: #213145;
+  --sn-inverse-on-surface: #eaf1ff;
+  --sn-outline: #777587;
+  --sn-outline-variant: #c7c4d8;
+
+  /* Primary Brand (Indigo) */
+  --sn-primary: #3525cd;
+  --sn-primary-hover: #291bb5;
+  --sn-on-primary: #ffffff;
+  --sn-primary-container: #4f46e5;
+  --sn-on-primary-container: #dad7ff;
+  --sn-inverse-primary: #c3c0ff;
+  --sn-surface-tint: #4d44e3;
+
+  /* Fixed Primaries */
+  --sn-primary-fixed: #e2dfff;
+  --sn-primary-fixed-dim: #c3c0ff;
+  --sn-on-primary-fixed: #0f0069;
+  --sn-on-primary-fixed-variant: #3323cc;
+
+  /* Secondary Brand (Emerald - Success / In Stock) */
+  --sn-secondary: #006c49;
+  --sn-on-secondary: #ffffff;
+  --sn-secondary-container: #6cf8bb;
+  --sn-on-secondary-container: #00714d;
+  --sn-secondary-fixed: #6ffbbe;
+  --sn-secondary-fixed-dim: #4edea3;
+  --sn-on-secondary-fixed: #002113;
+  --sn-on-secondary-fixed-variant: #005236;
+
+  /* Tertiary Brand (Rose / Accent / Discount) */
+  --sn-tertiary: #95002b;
+  --sn-on-tertiary: #ffffff;
+  --sn-tertiary-container: #bf0f3c;
+  --sn-on-tertiary-container: #ffd0d2;
+  --sn-tertiary-fixed: #ffdadb;
+  --sn-tertiary-fixed-dim: #ffb2b7;
+  --sn-on-tertiary-fixed: #40000d;
+  --sn-on-tertiary-fixed-variant: #92002a;
+
+  /* Error Colors */
+  --sn-error: #ba1a1a;
+  --sn-on-error: #ffffff;
+  --sn-error-container: #ffdad6;
+  --sn-on-error-container: #93000a;
+
+  /* Typography */
+  --font-heading: 'Manrope', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* Radii */
+  --radius-sm: 0.25rem;   /* 4px */
+  --radius-default: 0.5rem; /* 8px */
+  --radius-md: 0.75rem;   /* 12px */
+  --radius-lg: 1rem;      /* 16px */
+  --radius-xl: 1.25rem;   /* 20px */
+  --radius-full: 9999px;  /* Pill */
+
+  /* Elevation & Shadows */
+  --shadow-level-0: none;
+  --shadow-level-1: 0px 2px 8px rgba(11, 28, 48, 0.04);
+  --shadow-level-2: 0px 4px 12px rgba(79, 70, 229, 0.05); /* Soft primary tint */
+  --shadow-level-2-hover: 0px 8px 24px rgba(79, 70, 229, 0.12);
+  --shadow-level-3: 0px 16px 36px rgba(11, 28, 48, 0.14);
+
+  /* Layout Constraints */
+  --max-width: 1280px;
+  --gutter-desktop: 24px;
+  --margin-desktop: 48px;
+  --margin-mobile: 16px;
+}
